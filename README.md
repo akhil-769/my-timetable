@@ -6,10 +6,22 @@ No account, no sign-up, no internet needed. Your schedule lives on your phone.
 
 ---
 
+## 📸 Screenshots
+
+| Today (Monday) | Wednesday | Thursday (with labs) | Friday |
+|:--:|:--:|:--:|:--:|
+| ![Today view](screenshots/01-today-monday.jpg) | ![Wednesday](screenshots/03-wednesday.jpg) | ![Thursday labs](screenshots/05-thursday-labs.jpg) | ![Friday](screenshots/07-friday.jpg) |
+
+*More screenshots (every day of the week) are in the [`screenshots/`](screenshots/) folder.*
+
+---
+
 ## ✨ Features
 
-- **Your weekly timetable** — add each class with its **subject**, **room**, **day**, and **time/period**.
-- **"Today" view** — see just the classes you have today, in order.
+- **Your weekly timetable** — add each class with its **subject**, **teacher**, **room**, **course code**, **day**, and **time**.
+- **Day-by-day view** — swipe between **Mon–Sat** tabs; the current day is marked with a dot and labelled **"Today"**, and each day shows its **class count** (e.g. *5 classes*).
+- **Clean timeline layout** — classes sit on a vertical timeline with hour markers, each card carrying a **colour-coded accent** so subjects are easy to tell apart at a glance.
+- **Lab tagging** — practical sessions get a **`LAB` badge** so they stand out from lectures.
 - **Live clock & next-class highlight** — the app ticks in real time and shows which class is **coming up next**.
 - **Reminders 5 minutes before each class** — a notification goes off 5 minutes before every class so you have time to get there. Toggle it on/off in **Settings**.
 - **Add / edit / delete classes** — full control over your schedule, changes saved instantly on-device.
